@@ -22,8 +22,24 @@ html, body {
   color: #56635d;
 }
 
-.main h3 {
+.main .section-title {
   font-size: 30px;
   color: #5a826e;
   font-weight: bold;
+}
+.main .about {
+  display: flex;
+}
+.main .about .left {
+  width: 50%;
+}
+.main .about .left h4 {
+  font-size: 24px;
+  color: #ffcc74;
+  line-height: 1.6;
+}
+.main .about img {
+  width: 50%;
+  margin: 0 auto;
+  height: auto;
 }/*# sourceMappingURL=style.css.map */

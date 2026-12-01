@@ -21,9 +21,28 @@ html, body {
       }   
 }
 .main{
-        h3{
+        .section-title{
         font-size: 30px;
         color:#5a826e;
         font-weight:bold;
          }
+         .about{
+             display: flex;
+             .left{
+                width: 50%;
+                h4{
+                    font-size: 24px;
+                    color:#ffcc74;
+                    line-height: 1.6;
+                }
+                  }
+                img{
+                        width: 50%;
+                        margin:0 auto;
+                        height: auto;
+                    }
+        } 
+
+
+         
 }
